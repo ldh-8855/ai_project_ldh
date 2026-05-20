@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>환자 혈압 데이터 테이블</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 32px;
+        font-family: "Segoe UI", "Malgun Gothic", sans-serif;
+        background: #f5f7fb;
+        color: #1f2937;
+      }
+
+      .container {
+        max-width: 980px;
+        margin: 0 auto;
+        background: #ffffff;
+        border: 1px solid #dbe3ef;
+        border-radius: 16px;
+        box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+        padding: 32px;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: 2rem;
+      }
+
+      .description {
+        margin: 0 0 24px;
+        color: #607089;
+      }
+
+      .summary {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+
+      .summary-card {
+        padding: 16px;
+        border-radius: 12px;
+        background: #f8fbff;
+        border: 1px solid #dbe7f5;
+      }
+
+      .summary-card strong {
+        display: block;
+        margin-bottom: 6px;
+        font-size: 0.95rem;
+      }
+
+      .summary-card span {
+        font-size: 1.4rem;
+        font-weight: 700;
+        color: #1d4ed8;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        overflow: hidden;
+        border-radius: 12px;
+      }
+
+      thead {
+        background: #eaf2ff;
+      }
+
+      th,
+      td {
+        padding: 12px 14px;
+        text-align: left;
+        border-bottom: 1px solid #e5edf7;
+      }
+
+      tbody tr:nth-child(even) {
+        background: #fafcff;
+      }
+
+      tbody tr:hover {
+        background: #f3f8ff;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <h1>환자 혈압 데이터 테이블</h1>
+      <p class="description">결측치가 없는 정상 데이터만 표시합니다.</p>
+
+      <section class="summary">
+        <div class="summary-card">
+          <strong>전체 데이터 수</strong>
+          <span>100</span>
+        </div>
+        <div class="summary-card">
+          <strong>제외된 데이터 수</strong>
+          <span>0</span>
+        </div>
+        <div class="summary-card">
+          <strong>정상 데이터 수</strong>
+          <span>100</span>
+        </div>
+      </section>
+
+      <table>
+        <thead>
+          <tr>
+            <th>이름</th>
+            <th>나이</th>
+            <th>혈압</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>안채원</td><td>28</td><td>134</td></tr>
+          <tr><td>신다은</td><td>50</td><td>131</td></tr>
+          <tr><td>한현우</td><td>42</td><td>130</td></tr>
+          <tr><td>이혜진</td><td>34</td><td>128</td></tr>
+          <tr><td>홍예준</td><td>58</td><td>138</td></tr>
+          <tr><td>장태현</td><td>26</td><td>138</td></tr>
+          <tr><td>이준우</td><td>45</td><td>136</td></tr>
+          <tr><td>박하은</td><td>57</td><td>140</td></tr>
+          <tr><td>최지후</td><td>30</td><td>132</td></tr>
+          <tr><td>홍태현</td><td>55</td><td>136</td></tr>
+          <tr><td>황민서</td><td>27</td><td>126</td></tr>
+          <tr><td>황혜진</td><td>54</td><td>130</td></tr>
+          <tr><td>한은지</td><td>48</td><td>127</td></tr>
+          <tr><td>조지민</td><td>46</td><td>130</td></tr>
+          <tr><td>안정우</td><td>42</td><td>140</td></tr>
+          <tr><td>송지유</td><td>35</td><td>137</td></tr>
+          <tr><td>박주원</td><td>59</td><td>121</td></tr>
+          <tr><td>오민준</td><td>46</td><td>138</td></tr>
+          <tr><td>한소연</td><td>38</td><td>124</td></tr>
+          <tr><td>오다은</td><td>35</td><td>128</td></tr>
+          <tr><td>안지우</td><td>24</td><td>133</td></tr>
+          <tr><td>최서윤</td><td>24</td><td>122</td></tr>
+          <tr><td>조유진</td><td>33</td><td>138</td></tr>
+          <tr><td>박하은</td><td>50</td><td>129</td></tr>
+          <tr><td>오가은</td><td>35</td><td>131</td></tr>
+          <tr><td>강민서</td><td>50</td><td>133</td></tr>
+          <tr><td>박서연</td><td>20</td><td>137</td></tr>
+          <tr><td>권은지</td><td>49</td><td>130</td></tr>
+          <tr><td>신시우</td><td>25</td><td>120</td></tr>
+          <tr><td>강서준</td><td>29</td><td>121</td></tr>
+          <tr><td>권가은</td><td>32</td><td>128</td></tr>
+          <tr><td>박지민</td><td>34</td><td>140</td></tr>
+          <tr><td>신서윤</td><td>55</td><td>121</td></tr>
+          <tr><td>정가은</td><td>53</td><td>133</td></tr>
+          <tr><td>윤지호</td><td>30</td><td>138</td></tr>
+          <tr><td>조서윤</td><td>38</td><td>130</td></tr>
+          <tr><td>조다은</td><td>37</td><td>133</td></tr>
+          <tr><td>송지우</td><td>31</td><td>126</td></tr>
+          <tr><td>최예준</td><td>27</td><td>137</td></tr>
+          <tr><td>조지유</td><td>30</td><td>140</td></tr>
+          <tr><td>신예은</td><td>24</td><td>140</td></tr>
+          <tr><td>조서연</td><td>54</td><td>126</td></tr>
+          <tr><td>조민준</td><td>39</td><td>133</td></tr>
+          <tr><td>이시우</td><td>50</td><td>128</td></tr>
+          <tr><td>이하준</td><td>25</td><td>133</td></tr>
+          <tr><td>서태현</td><td>50</td><td>130</td></tr>
+          <tr><td>윤수아</td><td>27</td><td>124</td></tr>
+          <tr><td>박소연</td><td>44</td><td>135</td></tr>
+          <tr><td>신다은</td><td>59</td><td>128</td></tr>
+          <tr><td>임유진</td><td>40</td><td>137</td></tr>
+          <tr><td>신지우</td><td>34</td><td>122</td></tr>
+          <tr><td>장다은</td><td>27</td><td>128</td></tr>
+          <tr><td>강다은</td><td>54</td><td>140</td></tr>
+          <tr><td>전예준</td><td>48</td><td>121</td></tr>
+          <tr><td>최예준</td><td>23</td><td>120</td></tr>
+          <tr><td>오지민</td><td>42</td><td>129</td></tr>
+          <tr><td>오예은</td><td>23</td><td>121</td></tr>
+          <tr><td>송수아</td><td>23</td><td>139</td></tr>
+          <tr><td>한유진</td><td>28</td><td>136</td></tr>
+          <tr><td>김지후</td><td>30</td><td>137</td></tr>
+          <tr><td>조준우</td><td>23</td><td>125</td></tr>
+          <tr><td>이준우</td><td>50</td><td>120</td></tr>
+          <tr><td>이서준</td><td>39</td><td>131</td></tr>
+          <tr><td>조하은</td><td>58</td><td>135</td></tr>
+          <tr><td>황지후</td><td>57</td><td>130</td></tr>
+          <tr><td>황은지</td><td>40</td><td>122</td></tr>
+          <tr><td>오지유</td><td>25</td><td>122</td></tr>
+          <tr><td>신도윤</td><td>24</td><td>139</td></tr>
+          <tr><td>강채원</td><td>26</td><td>137</td></tr>
+          <tr><td>김지후</td><td>36</td><td>120</td></tr>
+          <tr><td>오나연</td><td>49</td><td>129</td></tr>
+          <tr><td>오현우</td><td>53</td><td>123</td></tr>
+          <tr><td>박지후</td><td>46</td><td>121</td></tr>
+          <tr><td>강지유</td><td>38</td><td>123</td></tr>
+          <tr><td>강예은</td><td>37</td><td>120</td></tr>
+          <tr><td>장서윤</td><td>20</td><td>131</td></tr>
+          <tr><td>한예준</td><td>30</td><td>131</td></tr>
+          <tr><td>안은지</td><td>28</td><td>138</td></tr>
+          <tr><td>이태현</td><td>30</td><td>129</td></tr>
+          <tr><td>조유진</td><td>41</td><td>128</td></tr>
+          <tr><td>신유진</td><td>39</td><td>126</td></tr>
+          <tr><td>홍준우</td><td>33</td><td>132</td></tr>
+          <tr><td>박서준</td><td>50</td><td>136</td></tr>
+          <tr><td>황다은</td><td>27</td><td>128</td></tr>
+          <tr><td>권태현</td><td>58</td><td>129</td></tr>
+          <tr><td>한다은</td><td>34</td><td>123</td></tr>
+          <tr><td>한지유</td><td>39</td><td>134</td></tr>
+          <tr><td>최서윤</td><td>48</td><td>127</td></tr>
+          <tr><td>최소연</td><td>40</td><td>131</td></tr>
+          <tr><td>송민서</td><td>33</td><td>132</td></tr>
+          <tr><td>송예은</td><td>33</td><td>131</td></tr>
+          <tr><td>장소연</td><td>46</td><td>128</td></tr>
+          <tr><td>황현우</td><td>39</td><td>135</td></tr>
+          <tr><td>조수아</td><td>22</td><td>122</td></tr>
+          <tr><td>송가은</td><td>59</td><td>126</td></tr>
+          <tr><td>조서연</td><td>49</td><td>137</td></tr>
+          <tr><td>황나연</td><td>34</td><td>131</td></tr>
+          <tr><td>강태현</td><td>41</td><td>129</td></tr>
+          <tr><td>이시우</td><td>44</td><td>134</td></tr>
+          <tr><td>서태현</td><td>51</td><td>140</td></tr>
+        </tbody>
+      </table>
+    </main>
+  </body>
+</html>
